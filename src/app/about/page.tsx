@@ -11,7 +11,7 @@ export default function AboutPage() {
           <div className="absolute -inset-1 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full opacity-75 group-hover:opacity-100 blur transition duration-1000 group-hover:duration-200"></div>
           <div className="w-48 h-48 relative flex-shrink-0 rounded-full overflow-hidden border-4 border-white dark:border-black shadow-2xl z-10">
              <Image
-              src="/images/foto.jpeg"
+              src="/images/Foto.jpeg"
               alt="Foto de perfil"
               fill
               className="object-cover transition-transform duration-500 group-hover:scale-110"
